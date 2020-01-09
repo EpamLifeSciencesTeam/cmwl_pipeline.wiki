@@ -1,4 +1,4 @@
-*CP Database
-*CP Diagrams
-*CP Entities
-*CP Views
+* CP Database
+* CP Diagrams
+* CP Entities
+* CP Views
