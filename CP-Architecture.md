@@ -1,5 +1,4 @@
-![](https://kb.epam.com/display/EPMLSTR/CP+Architecture?preview=/885127829/885127846/IMG_0832.jpg)
-![](https://kb.epam.com/display/EPMLSTR/CP+Architecture?preview=/885127829/885127846/IMG_0832.jpg)
+![IMG_0832](https://user-images.githubusercontent.com/17495537/72068078-3ffad180-32f5-11ea-88f9-5ee5b5880c80.jpg)
 DEVOPS
 
 
