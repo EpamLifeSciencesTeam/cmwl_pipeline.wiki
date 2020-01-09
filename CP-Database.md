@@ -4,6 +4,6 @@
 * [CP Project Table](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Project-Table)
 * CP Role Table [TBD]
 * CP Run Table
-* CP Run To Configuration Table [TBD]
+* [CP Run To Configuration Table [TBD]](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Run-To-Configuration-Table-%5BTBD%5D)
 * CP Run To Parameter Table
 * CP User Table
