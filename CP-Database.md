@@ -6,4 +6,4 @@
 * [CP Run Table](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Run-Table)
 * [CP Run To Configuration Table [TBD]](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Run-To-Configuration-Table-%5BTBD%5D)
 * [CP Run To Parameter Table](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Run-To-Parameter-Table)
-* CP User Table
+* [CP User Table](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-User-Table)
