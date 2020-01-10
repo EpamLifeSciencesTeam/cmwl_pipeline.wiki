@@ -6,5 +6,5 @@
 | 4 | status          |                                                                                            |
 | 5 | time_start      |                                                                                            |
 | 6 | time_end        |                                                                                            |
-| 7 | user_id         |                                                                                            |
+| 7 | user_id         | FK                                                                                             |
 | 8 | results         |                                                                                            |
