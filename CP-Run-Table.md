@@ -1,3 +1,4 @@
+based on [CP Run Entity](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Run-Entity): id + project + project version + params + status + time_start + time_end + user + results
 |   | parameter       | description                                                                                |
 |---|-----------------|--------------------------------------------------------------------------------------------|
 | 1 | run_id          | PK                                                                                         |
