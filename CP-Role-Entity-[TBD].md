@@ -1,0 +1,1 @@
+Role - set of permissions. In the current CP version we have only 2 options (user, admin).
