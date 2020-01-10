@@ -1,5 +1,5 @@
-* CP Parameter Entity
-* CP Project Entity
-* CP Role Entity [TBD]
-* CP Run Entity
-* CP User Entity
+* [CP Parameter Entity](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Parameter-Entity)
+* [CP Project Entity](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Project-Entity)
+* [CP Role Entity [TBD]](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Role-Entity-%5BTBD%5D)
+* [CP Run Entity](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-Run-Entity)
+* [CP User Entity](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-User-Entity)
