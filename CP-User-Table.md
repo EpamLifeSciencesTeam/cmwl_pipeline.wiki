@@ -1,3 +1,4 @@
+based on [CP User Entity](https://github.com/EpamLifeSciencesTeam/cmwl_pipeline/wiki/CP-User-Entity): id + email + password + role + first name + last name + profile picture
 |   | parameter       | description |
 |---|-----------------|-------------|
 | 1 | user_id         | PK          |
