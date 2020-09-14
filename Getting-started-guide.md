@@ -13,7 +13,7 @@
 
 settings -> plugins →  enter "scala"
 
-### PREPARE SCALA FORMATTER
+### Prepare scala formatter
 
 settings -> editor -> codestyle -> scala ->
 
@@ -25,7 +25,7 @@ settings -> editor -> codestyle -> scala ->
 
 ### Enable GitHook(See KB)
 
-## TIPS & TRICKS PREPARING SBT PREFERENCES IN IDEA TO USE SBT SHELL
+## Tips & Tricks preparing sbt preferences in idea to use sbt shell
 
 ### Prepare IntelliJ SBT configuration:
 
@@ -35,21 +35,20 @@ settings -> editor -> codestyle -> scala ->
 - Download -> check On Library Sources, sbt sources
 - Use SBT-shell -> for imports, for builds
 
-### GIT. OUR WORK STYLE AND WORKFLOW Rules on the project(for students only)
+### Git. Our work style and workflow. Rules on the project(for students only)
 
-We only use rebase, Do not use merge, ever
+- We only use rebase. Do not use merge, ever.
 We use forks, so we push into our forks, not to the origin
 Before we push, we squash commits using rebase(rebase -i HEAD~)
-Try not to squash commits that aren't yours, to do that carefully count commits on your branch, it is better to squash not all commits but to avoid conflicts
-It is not good practice to force-push your commits(cause this way we lose informative history), so try to check everything and do everything before you push
-Name your requests like: "EPMLSTRCMW-142: Get project versions from GitLab" - where 142 -is task number in JIRA, and "Get project versions from GitLab" - is branch description
-Name your branches like: "EPMLSTRCMW-46-setup-project" - using the same rules as in point above
+- Try not to squash commits that aren't yours, to do that carefully count commits on your branch, it is better to squash not all commits but to avoid conflicts.
+- It is not good practice to force-push your commits(cause this way we lose informative history), so try to check everything and do everything before you push
+- Name your requests like: "EPMLSTRCMW-142: Get project versions from GitLab" - where 142 -is task number in JIRA, and "Get project versions from GitLab" - is branch description
+- Name your branches like: "EPMLSTRCMW-46-setup-project" - using the same rules as in point above
 When you are ready to be reviewed you should notify(link in clack)your colleagues
 
+### Prepare Docker
 
-### PREPARE DOCKER
-
-TO TUNE IDEA TO WORK WITH DB in DOCKER
+To tune IDEA to work with DB in Docker
 
 ```bash
 run->edit configurations->environment variables-> add variables: EXAMPLE(you should change variables values as you wish): CMWL_DB_SERVER_NAME=localhost;CMWL_DB_PORT_NUMBER=5432;CMWL_DB_NAME=postgres;CMWL_DB_USER=postgres;CMWL_DB_PASSWORD=docker;
@@ -59,7 +58,7 @@ run->edit configurations->environment variables-> add variables: EXAMPLE(you sho
 CMWL_MONGO_USER=mongoUser;CMWL_MONGO_PASSWORD=password;CMWL_MONGO_HOST=localhost;CMWL_MONGO_PORT=27017;CMWL_MONGO_AUTH=admin;CMWL_MONGO_DB=mongo;CMWL_MONGO_COLLECTION=configurations;
 ```
 
-THE SAME FOR TESTS WILL BE DONE: 
+The same for tests will be done: 
 
 ```bash
 CMWL_TEST_DB_SERVER_NAME=localhost;CMWL_TEST_DB_PORT_NUMBER=5432;CMWL_TEST_DB_NAME=postgres;CMWL_TEST_DB_USER=postgres;CMWL_TEST_DB_PASSWORD=docker;
@@ -69,7 +68,7 @@ CMWL_TEST_DB_SERVER_NAME=localhost;CMWL_TEST_DB_PORT_NUMBER=5432;CMWL_TEST_DB_NA
 CMWL_TEST_MONGO_USER=mongoUser;CMWL_TEST_MONGO_PASSWORD=password;CMWL_TEST_MONGO_HOST=localhost;CMWL_TEST_MONGO_PORT=27017;CMWL_TEST_MONGO_AUTH=admin;CMWL_TEST_MONGO_DB=mongo;CMWL_TEST_MONGO_COLLECTION=configurations
 ```
 
-IN UNIX SYSTEMS OR WINDOWS AFTER INSTALLING DOCKER BEFORE EVERY PROJECT RUN YOU SHOULD RUN:
+In unix systems or windows after installing Docker before every project run you should run:
 
 ```bash
 docker run --rm --name pg-docker -e POSTGRES_PASSWORD=docker -d -p 5432:5432 -v $HOME/docker/volumes/postgres:/var/lib/postgresql/data postgres
@@ -83,7 +82,7 @@ docker run --rm --name mongo-docker -d -p 27017:27017 mongo mongod - auth
 instead of previous line you can try: docker run --rm --name mongo-docker -d -p 27017:27017 mongo
 ```
 
-FOR MONGO YOU SHOULD FIRST RUN:
+For MongoDB you should first run:
 
 ```bash
 sudo docker exec -i -t mongo-docker bash
@@ -101,9 +100,10 @@ use admin
 db.createUser({user:"mongoUser",pwd:"password",roles:[{role:"root",db:"admin"}]})
 ```
 
-RESUME
+Summary
 
-create a fork and work with it
-name of commits are checked by githook(see readme)
-as you can see in our Travis configurations, Travis build, in addition to test and it:test, includes a task to check undeclared dependencies, so pay attention to dependencies you create, and be sure, that they are declared in build.sbt in order to pass undeclaredCompileDependenciesTest task
+- create a fork and work with it
+- name of commits are checked by githook(see readme)
+- as you can see in our Travis configurations, Travis build, in addition to test and it:test, includes a task to check undeclared dependencies, so pay attention to dependencies you create, and be sure, that they are declared in build.
+- sbt in order to pass undeclaredCompileDependenciesTest task
 be sure your task has passed Travis check before you ask to review it(name requests and branches using style-guides)
