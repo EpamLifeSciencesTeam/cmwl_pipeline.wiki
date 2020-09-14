@@ -1,5 +1,7 @@
 # WHAT TO DO
 
+You can check a video version by this link: [setting up](https://epam-my.sharepoint.com/:v:/p/iaroslav_tavchenkov/EW9aX7_aW4hLp5XZsyFPiA0BYxGtSS84exYlNVTJ52f_Rg?e=apixof)
+
 ## Preparing infrastructure
 
 - Download or clone project
