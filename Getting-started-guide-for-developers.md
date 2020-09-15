@@ -27,6 +27,12 @@ settings -> editor -> codestyle -> scala ->
 
 ### Enable GitHook(See KB)
 
+#### For Windows 
+- Using Gitbash terminal go to the project folder and run this command:
+```console
+bash instal.sh
+```
+
 ## Tips & Tricks preparing sbt preferences in idea to use sbt shell
 
 ### Prepare IntelliJ SBT configuration:
