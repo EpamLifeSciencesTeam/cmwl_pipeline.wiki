@@ -59,7 +59,7 @@ When you are ready to be reviewed you should notify(link in clack)your colleague
 #### To tune IDEA to work with DB in Docker
 
 
-run->edit configurations->environment variables-> add variables: EXAMPLE(you should change variables values as you wish): 
+- run->edit configurations->environment variables-> add variables: EXAMPLE(you should change variables values as you wish): 
 ```bash
 CMWL_DB_SERVER_NAME=localhost;CMWL_DB_PORT_NUMBER=5432;CMWL_DB_NAME=postgres;CMWL_DB_USER=postgres;CMWL_DB_PASSWORD=docker;
 ```
