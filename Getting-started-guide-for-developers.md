@@ -88,8 +88,9 @@ docker run --rm --name pg-docker -e POSTGRES_PASSWORD=docker -d -p 5432:5432 -v 
 docker run --rm --name mongo-docker -d -p 27017:27017 mongo mongod - auth
 ```
 
+- instead of previous line you can try:
 ```bash
-instead of previous line you can try: docker run --rm --name mongo-docker -d -p 27017:27017 mongo
+docker run --rm --name mongo-docker -d -p 27017:27017 mongo
 ```
 
 #### For MongoDB you should first run:
