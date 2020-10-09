@@ -111,6 +111,18 @@ use admin
 db.createUser({user:"mongoUser",pwd:"password",roles:[{role:"root",db:"admin"}]})
 ```
 
+or you can try
+
+```bash
+mongo --username mongoUser --password password --authenticationDatabase admin  --host localhost  --port 27017
+```
+
+and then 
+
+```bash
+db.createUser({user:"mongoUser",pwd:"password",roles:[{role:"root",db:"admin"}]})
+```
+
 ## Summary
 
 - create a fork and work with it
