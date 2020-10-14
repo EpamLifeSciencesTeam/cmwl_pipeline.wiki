@@ -12,3 +12,4 @@ id + project + project version + params + status + time_start + time_end + user 
 | 6 | time_end        |                                                                                            |
 | 7 | user_id         | FK                                                                                             |
 | 8 | results         |                                                                                            |
+| 9 | cmwl_workflow_id|                                                                                            |
