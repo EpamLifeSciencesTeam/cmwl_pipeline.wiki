@@ -138,7 +138,7 @@ CMWL_GITLAB_TOKEN=
 
 A value for CMWL_GITLAB_TOKEN you should copy from this link: [CMWL_GITLAB_TOKEN](https://ap-northeast-1.console.aws.amazon.com/systems-manager/parameters/?region=ap-northeast-1&tab=Table)
 
-If you signed-in AWS and still get an error, trying open a link, choose this region "Asia Pacific (Tokyo)ap-northeast-1"
+If you signed-in AWS and still get an error, trying to open a link, then choose this region "Asia Pacific (Tokyo)ap-northeast-1"
 
 Also make sure that config file in _cmwl_pipeline/portal/src/main/resources/application.conf_ has been configured properly:
 ```console
