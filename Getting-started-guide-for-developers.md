@@ -140,7 +140,7 @@ A value for CMWL_GITLAB_TOKEN you should copy from this link: [CMWL_GITLAB_TOKEN
 
 If you signed-in AWS and still get an error, trying open a link, choose this region "Asia Pacific (Tokyo)ap-northeast-1"
 
-Also make sure that config file in cmwl_pipeline/portal/src/main/resources/application.conf has beeb configured properly:
+Also make sure that config file in _cmwl_pipeline/portal/src/main/resources/application.conf_ has beeb configured properly:
 ```console
   gitlab {
     url = "https://gitlab.cmwl.ru.com/api/v4/"
