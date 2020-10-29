@@ -123,6 +123,19 @@ and then
 db.createUser({user:"mongoUser",pwd:"password",roles:[{role:"root",db:"admin"}]})
 ```
 
+### Prepare Gitlab
+
+Gitlab is available by this address:
+https://gitlab.cmwl.ru.com/
+
+Make sure you got your GlobalProtect app connected to the EPAM VPN network otherwise you'll not be able work with gitlab.
+
+Then you should add Environment variable with Gitlab token to your idea
+
+```console
+CMWL_GITLAB_TOKEN=
+```
+
 ## Summary
 
 - create a fork and work with it
