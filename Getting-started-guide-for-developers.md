@@ -136,6 +136,8 @@ Then you should add Environment variable with Gitlab token to your idea
 CMWL_GITLAB_TOKEN=
 ```
 
+A value for CMWL_GITLAB_TOKEN you should copy from this link: [CMWL_GITLAB_TOKEN](https://ap-northeast-1.console.aws.amazon.com/systems-manager/parameters/?region=ap-northeast-1&tab=Table)
+
 ## Summary
 
 - create a fork and work with it
