@@ -138,8 +138,22 @@ CMWL_GITLAB_TOKEN=
 
 A value for CMWL_GITLAB_TOKEN you should copy from this link: [CMWL_GITLAB_TOKEN](https://ap-northeast-1.console.aws.amazon.com/systems-manager/parameters/?region=ap-northeast-1&tab=Table)
 
-If you signed-in AWS and still get an error, trying open a link, choose this region "Asia Pacific (Tokyo)ap-northeast-1":
+If you signed-in AWS and still get an error, trying open a link, choose this region "Asia Pacific (Tokyo)ap-northeast-1"
 
+Also make sure that config file in cmwl_pipeline/portal/src/main/resources/application.conf has beeb configured properly:
+```console
+  gitlab {
+    url = "https://gitlab.cmwl.ru.com/api/v4/"
+    path = "admin"
+    path = ${?CMWL_GITLAB_USER_NAME}
+    token = "token"
+    token = ${?CMWL_GITLAB_TOKEN}
+    defaultFileVersion = "v0.0.1"
+    defaultFileVersion = ${?CMWL_DEFAULT_FILE_VERSION}
+    defaultBranch = "master"
+    defaultBranch = ${?CMWL_DEFAULT_BRANCH}
+  }
+```
 
 ## Summary
 
