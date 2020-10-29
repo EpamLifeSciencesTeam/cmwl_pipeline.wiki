@@ -138,6 +138,9 @@ CMWL_GITLAB_TOKEN=
 
 A value for CMWL_GITLAB_TOKEN you should copy from this link: [CMWL_GITLAB_TOKEN](https://ap-northeast-1.console.aws.amazon.com/systems-manager/parameters/?region=ap-northeast-1&tab=Table)
 
+If you signed-in AWS and still get an error, trying open a link, choose this region "Asia Pacific (Tokyo)ap-northeast-1":
+
+
 ## Summary
 
 - create a fork and work with it
