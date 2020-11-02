@@ -1,6 +1,6 @@
 # WHAT TO DO
 
-You can check a video version by this link: [setting up](https://epam-my.sharepoint.com/:v:/p/iaroslav_tavchenkov/EW9aX7_aW4hLp5XZsyFPiA0BYxGtSS84exYlNVTJ52f_Rg?e=apixof)
+You can check a video version by this link: [setting up](https://epam.sharepoint.com/:v:/s/ScalaCompetency/EeUvPrUDKClEqXx7etjP0ogBYy3yz2cAfqmzHThlhSBq9g?e=0BTg5F)
 
 ## Preparing infrastructure
 
